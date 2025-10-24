@@ -74,15 +74,15 @@ class DaDataCompany extends DaDataService
 
         $locations_array = [];
         if (! is_null($locations)) {
-            for ($i = 0; $i < count(explode(',', $locations)); $i++) {
-                array_push($locations_array, ['kladr_id' => trim($locations[$i])]);
+            foreach (explode(',', $locations) as $location) {
+                array_push($locations_array, ['kladr_id' => trim($location)]);
             }
         }
 
         $locations_boost_array = [];
         if (! is_null($locations_boost)) {
-            for ($i = 0; $i < count(explode(',', $locations_boost)); $i++) {
-                array_push($locations_boost_array, ['kladr_id' => trim($locations_boost[$i])]);
+            foreach (explode(',', $locations_boost) as $location_boost) {
+                array_push($locations_boost_array, ['kladr_id' => trim($location_boost)]);
             }
         }
 
